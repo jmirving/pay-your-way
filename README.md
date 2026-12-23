@@ -3,7 +3,7 @@
 **We measure success in gallons, not tokens.**
 
 <!-- water-ledger:start -->
-**Gallons consumed:** Unknown (no quantified estimates yet); 1 unestimated AI commit.
+**Gallons consumed:** Unknown (no quantified estimates yet); 2 unestimated AI commits.
 
 **Gallons saved:** 0 verified US gal.
 <!-- water-ledger:end -->
