@@ -1,5 +1,15 @@
 # Pay Your Way
 
+**We measure success in gallons, not tokens.**
+
+<!-- water-ledger:start -->
+**Gallons consumed:** Unknown (no quantified estimates yet); 1 unestimated AI commit.
+
+**Gallons saved:** 0 verified US gal.
+<!-- water-ledger:end -->
+
+[Water ledger and estimation method](docs/water-accounting.md).
+
 **Can AI create enough measurable water, energy, and climate benefit to justify some of the resources spent running it?**
 
 This repository is an attempt to answer that with measured interventions instead of slogans.

@@ -1,0 +1,10 @@
+{
+  "ai_commits": [
+    {
+      "id": "ai-20261223-water-ledger",
+      "gallons_consumed": null,
+      "basis": "Hosted assistant session: per-model token usage and routing were not available. No provider average was substituted."
+    }
+  ],
+  "verified_interventions": []
+}
