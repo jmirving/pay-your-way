@@ -25,7 +25,18 @@ def _number(evidence: Mapping[str, Any], key: str) -> float:
 
 
 def _flag(evidence: Mapping[str, Any], key: str) -> bool:
-    return bool(evidence.get(key, False))
+    value = evidence.get(key)
+    if value is None or isinstance(value, bool):
+        return value is True
+    if isinstance(value, str):
+        normalized = value.strip().lower()
+        if normalized in {"", "false", "no", "0"}:
+            return False
+        if normalized in {"true", "yes", "1"}:
+            return True
+    if isinstance(value, int) and value in (0, 1):
+        return value == 1
+    raise ValueError(f"{key}: expected a boolean or an explicit true/false value")
 
 
 def recommend_actions(
@@ -109,7 +120,8 @@ def recommend_actions(
             )
 
     # AMI / customer-side pathway.
-    if ami_available and continuous_flow_gph > 0:
+    if (ami_available and not only_aggregate_data and continuous_flow_gph > 0
+            and scope in {"facility", "portfolio", "multi_site"}):
         if known_legitimate_continuous_use:
             add(
                 "verify_usage_context",
@@ -136,11 +148,11 @@ def recommend_actions(
                     "Persistent facility-level AMI flow should first be isolated among fixtures/equipment/service lines.",
                 )
 
-        if continuous_duration_hours >= 24:
+        if not known_legitimate_continuous_use and continuous_duration_hours >= 24:
             target = "rank_ami_continuous_use" if scope in {"portfolio", "multi_site"} else "facility_inspection"
             add(target, 2, "The continuous-use signal persists for at least 24 hours.")
 
-        if bill_multiplier >= 1.5:
+        if not known_legitimate_continuous_use and bill_multiplier >= 1.5:
             add(
                 "facility_inspection",
                 2,

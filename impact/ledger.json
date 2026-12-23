@@ -4,6 +4,11 @@
       "id": "ai-20261223-water-ledger",
       "gallons_consumed": null,
       "basis": "Hosted assistant session: per-model token usage and routing were not available. No provider average was substituted."
+    },
+    {
+      "id": "ai-20261223-triage-guardrails",
+      "gallons_consumed": null,
+      "basis": "Hosted assistant session: attributable per-request token usage and routing not available."
     }
   ],
   "verified_interventions": []
