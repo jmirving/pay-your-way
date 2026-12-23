@@ -9,6 +9,11 @@
       "id": "ai-20261223-triage-guardrails",
       "gallons_consumed": null,
       "basis": "Hosted assistant session: attributable per-request token usage and routing not available."
+    },
+    {
+      "id": "ai-20261223-offline-meter-demo",
+      "gallons_consumed": null,
+      "basis": "Hosted assistant session: attributable per-request token usage and routing not available; screening itself runs without any model."
     }
   ],
   "verified_interventions": []

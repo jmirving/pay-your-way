@@ -3,7 +3,7 @@
 **We measure success in gallons, not tokens.**
 
 <!-- water-ledger:start -->
-**Gallons consumed:** Unknown (no quantified estimates yet); 2 unestimated AI commits.
+**Gallons consumed:** Unknown (no quantified estimates yet); 3 unestimated AI commits.
 
 **Gallons saved:** 0 verified US gal.
 <!-- water-ledger:end -->
@@ -46,6 +46,8 @@ Requires Python 3.11+.
 4. Add `--json` for machine-readable output.
 
 The canonical CSV schema is demonstrated in `examples/synthetic_small_utility.csv`.
+
+The [offline meter review demo](docs/meter-screen.md) also screens fixed-width interval CSVs and produces a bounded human review queue.
 
 ## Near-term roadmap
 

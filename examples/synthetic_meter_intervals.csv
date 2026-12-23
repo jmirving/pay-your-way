@@ -1,0 +1,17 @@
+meter_id,interval_end,gallons,known_use
+synthetic-flow,2026-01-01T00:01:00Z,0.4,false
+synthetic-flow,2026-01-01T00:02:00Z,0.4,false
+synthetic-flow,2026-01-01T00:03:00Z,0.4,false
+synthetic-flow,2026-01-01T00:04:00Z,0.4,false
+synthetic-flow,2026-01-01T00:05:00Z,0.4,false
+synthetic-flow,2026-01-01T00:06:00Z,0.4,false
+synthetic-flow,2026-01-01T00:07:00Z,0.4,false
+synthetic-flow,2026-01-01T00:08:00Z,0.4,false
+synthetic-normal,2026-01-01T00:01:00Z,0.4,true
+synthetic-normal,2026-01-01T00:02:00Z,0.4,true
+synthetic-normal,2026-01-01T00:03:00Z,0.4,true
+synthetic-normal,2026-01-01T00:04:00Z,0.4,true
+synthetic-gap,2026-01-01T00:01:00Z,0.4,false
+synthetic-gap,2026-01-01T00:02:00Z,,false
+synthetic-gap,2026-01-01T00:03:00Z,0.4,false
+synthetic-gap,2026-01-01T00:04:00Z,0.4,false
